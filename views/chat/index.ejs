@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main">
+        <div class="name">
+            <span class="icon">icon</span>
+            <input type="text" name="name-input" class="name-input" id="name-input" value="<%= username %>">
+        </div>
+        <ul class="message-container" id="message-container">
+            <!-- <li class="message-left">
+                <p class="message">incoming icnsosnfhdghdjhkdhjhdjshgdfhgdfhjdjhhjddhgjhdhjgf</p>
+                <span>time 26 july </span>
+            </li>
+            <li class="message-right">
+                <p class="message">incoming ddgdgdgdggddtdtdd</p>
+                <span>time 26 july </span>
+            </li> -->
+        </ul>
+        <div class="text" id="test"></div>
+        <form class="message-form" id="message-form">
+            <input type="text" name="message" id="message-input" class="message-input">
+            <div class="divider"></div>
+            <button class="send-btn">send <span>i</span></button>
+        </form>
+    </div>
+    <script src="/socket.io/socket.io.js" ></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
+
+<!-- <input type="hidden" id="current-username" value="<%= username %>">
+
+<div class="chat-wrapper">
+  <div class="sidebar">
+    <h3>Online Users</h3>
+    <ul id="online-users"></ul>
+  </div>
+
+  <div class="chat-main">
+    <ul id="message-container" class="message-container"></ul>
+
+    <form id="message-form">
+      <input type="text" id="message-input" placeholder="Type message..." required>
+      <input type="file" id="file-input" accept="image/*">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/main.js"></script> -->
